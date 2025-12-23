@@ -1,0 +1,35 @@
+{
+<<<<<<< HEAD
+  "name": "internal-sso-app",
+=======
+  "name": "local-auth-app",
+>>>>>>> 18107e2 (Local auth app with database)
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+<<<<<<< HEAD
+    "start": "node index.js"
+=======
+    "test": "echo \"Error: no test specified\" && exit 1"
+>>>>>>> 18107e2 (Local auth app with database)
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+<<<<<<< HEAD
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "passport": "^0.7.0",
+    "passport-azure-ad": "^4.3.5"
+=======
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+>>>>>>> 18107e2 (Local auth app with database)
+  }
+}
